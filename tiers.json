@@ -1,0 +1,8 @@
+{
+  "PvP": ["HT1 PvP","LT1 PvP","HT2 PvP","LT2 PvP","HT3 PvP","LT3 PvP","HT4 PvP","LT4 PvP","HT5 PvP","LT5 PvP"],
+  "Enchanted PvP": ["HT1 Enchanted PvP","LT1 Enchanted PvP","HT2 Enchanted PvP","LT2 Enchanted PvP","HT3 Enchanted PvP","LT3 Enchanted PvP","HT4 Enchanted PvP","LT4 Enchanted PvP","HT5 Enchanted PvP","LT5 Enchanted PvP"],
+  "UHC": ["HT1 UHC","LT1 UHC","HT2 UHC","LT2 UHC","HT3 UHC","LT3 UHC","HT4 UHC","LT4 UHC","HT5 UHC","LT5 UHC"],
+  "Skywars": ["HT1 Skywars","LT1 Skywars","HT2 Skywars","LT2 Skywars","HT3 Skywars","LT3 Skywars","HT4 Skywars","LT4 Skywars","HT5 Skywars","LT5 Skywars"],
+  "Potion": ["HT1 Pot","LT1 Pot","HT2 Pot","LT2 Pot","HT3 Pot","LT3 Pot","HT4 Pot","LT4 Pot","HT5 Pot","LT5 Pot"],
+  "Bedwars": ["HT1 Bedwars","LT1 Bedwars","HT2 Bedwars","LT2 Bedwars","HT3 Bedwars","LT3 Bedwars","HT4 Bedwars","LT4 Bedwars","HT5 Bedwars","LT5 Bedwars"]
+}

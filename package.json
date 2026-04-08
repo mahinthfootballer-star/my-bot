@@ -1,0 +1,15 @@
+{
+  "name": "bloxd-tier-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for posting tier results",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+    }
